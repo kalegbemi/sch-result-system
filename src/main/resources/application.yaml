@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: result_system
+
+  config:
+    import: classpath:properties.yml
+
+  datasource:
+    url: "jdbc:mysql://localhost:3306/sch-mgnt-system"
+    username: "root"
+    password: "${PASSWORD}"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
